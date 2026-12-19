@@ -4855,8 +4855,8 @@
                     "drmConfig": null
                 }
             ],
-            "eventSchedule": "00:00 WIB - 20/12/2026",
-            "isLiveEvent": false,
+            "eventSchedule": "LIVE NOW",
+            "isLiveEvent": true,
             "league": "DTV - Italian Serie A",
             "sportCategory": "Sepak Bola",
             "sportIcon": "⚽",
@@ -4874,10 +4874,10 @@
                 "isVersusMatch": true,
                 "matchTitle": "AC Milan vs Como",
                 "time": "00:00 WIB - 20/12/2026",
-                "schedule": "00:00 WIB - 20/12/2026",
-                "isLive": false,
+                "schedule": "LIVE NOW",
+                "isLive": true,
                 "isFinished": false,
-                "status": "00:00 WIB - 20/12/2026",
+                "status": "LIVE",
                 "t_stamp": 1797699600,
                 "s_stamp": 1797710400,
                 "timestamp": 1797699600000
