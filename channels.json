@@ -6039,8 +6039,8 @@
                     "resolutionLabel": "Jadwal (15:30 WIB - 19/12/2026)"
                 }
             ],
-            "eventSchedule": "15:30 WIB - 19/12/2026",
-            "isLiveEvent": false,
+            "eventSchedule": "LIVE NOW",
+            "isLiveEvent": true,
             "league": "DTV - Indonesian Championship",
             "sportCategory": "Sepak Bola",
             "sportIcon": "⚽",
@@ -6058,10 +6058,10 @@
                 "isVersusMatch": true,
                 "matchTitle": "De Red FC vs Persela Lamongan",
                 "time": "15:30 WIB - 19/12/2026",
-                "schedule": "15:30 WIB - 19/12/2026",
-                "isLive": false,
+                "schedule": "LIVE NOW",
+                "isLive": true,
                 "isFinished": false,
-                "status": "15:30 WIB - 19/12/2026",
+                "status": "LIVE",
                 "t_stamp": 1797669000,
                 "s_stamp": 1797679800,
                 "timestamp": 1797669000000
