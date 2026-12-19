@@ -4647,8 +4647,8 @@
                     "drmConfig": null
                 }
             ],
-            "eventSchedule": "21:00 WIB - 19/12/2026",
-            "isLiveEvent": false,
+            "eventSchedule": "LIVE NOW",
+            "isLiveEvent": true,
             "league": "DTV - Italian Serie A",
             "sportCategory": "Sepak Bola",
             "sportIcon": "⚽",
@@ -4666,10 +4666,10 @@
                 "isVersusMatch": true,
                 "matchTitle": "Sassuolo vs Parma",
                 "time": "21:00 WIB - 19/12/2026",
-                "schedule": "21:00 WIB - 19/12/2026",
-                "isLive": false,
+                "schedule": "LIVE NOW",
+                "isLive": true,
                 "isFinished": false,
-                "status": "21:00 WIB - 19/12/2026",
+                "status": "LIVE",
                 "t_stamp": 1797688800,
                 "s_stamp": 1797699600,
                 "timestamp": 1797688800000
