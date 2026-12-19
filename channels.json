@@ -6241,8 +6241,8 @@
                     "resolutionLabel": "Jadwal (20:00 WIB - 19/12/2026)"
                 }
             ],
-            "eventSchedule": "20:00 WIB - 19/12/2026",
-            "isLiveEvent": false,
+            "eventSchedule": "LIVE NOW",
+            "isLiveEvent": true,
             "league": "DTV - Spanish La Liga",
             "sportCategory": "Sepak Bola",
             "sportIcon": "⚽",
@@ -6260,10 +6260,10 @@
                 "isVersusMatch": true,
                 "matchTitle": "Sevilla vs Racing Santander",
                 "time": "20:00 WIB - 19/12/2026",
-                "schedule": "20:00 WIB - 19/12/2026",
-                "isLive": false,
+                "schedule": "LIVE NOW",
+                "isLive": true,
                 "isFinished": false,
-                "status": "20:00 WIB - 19/12/2026",
+                "status": "LIVE",
                 "t_stamp": 1797685200,
                 "s_stamp": 1797696000,
                 "timestamp": 1797685200000
@@ -6291,8 +6291,8 @@
                     "resolutionLabel": "Jadwal (20:00 WIB - 19/12/2026)"
                 }
             ],
-            "eventSchedule": "20:00 WIB - 19/12/2026",
-            "isLiveEvent": false,
+            "eventSchedule": "LIVE NOW",
+            "isLiveEvent": true,
             "league": "DTV - Turkish Super League",
             "sportCategory": "Sepak Bola",
             "sportIcon": "⚽",
@@ -6310,10 +6310,10 @@
                 "isVersusMatch": true,
                 "matchTitle": "Istanbul Buyuksehir Belediyesi vs Erzurum BB",
                 "time": "20:00 WIB - 19/12/2026",
-                "schedule": "20:00 WIB - 19/12/2026",
-                "isLive": false,
+                "schedule": "LIVE NOW",
+                "isLive": true,
                 "isFinished": false,
-                "status": "20:00 WIB - 19/12/2026",
+                "status": "LIVE",
                 "t_stamp": 1797685200,
                 "s_stamp": 1797696000,
                 "timestamp": 1797685200000
