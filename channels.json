@@ -8068,56 +8068,6 @@
                 "s_stamp": 1797778800,
                 "timestamp": 1797768000000
             }
-        },
-        {
-            "id": "event_dtv_4435998",
-            "name": "DTV - Turkish Super League: Konyaspor vs Eyupspor",
-            "logoUrl": "https://server.dopaminetv.my.id/logo/SuperLig.png",
-            "groupTitle": "EVENT",
-            "order": 41,
-            "tvgId": "event_dtv_4435998",
-            "isFavorite": false,
-            "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4435998.m3u8?pt=cf758ecb528aa0ae20495f5d&exp=1797699277",
-            "headers": {},
-            "drmConfig": null,
-            "sources": [
-                {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4435998.m3u8?pt=cf758ecb528aa0ae20495f5d&exp=1797699277",
-                    "manifestType": "hls",
-                    "headers": {},
-                    "drmConfig": null,
-                    "offlineImageUrl": "https://raw.githubusercontent.com/Chandra2702/DopamineTV/main/offline.png",
-                    "resolutionLabel": "Jadwal (17:30 WIB - 19/12/2026)"
-                }
-            ],
-            "eventSchedule": "Selesai",
-            "isLiveEvent": false,
-            "league": "DTV - Turkish Super League",
-            "sportCategory": "Sepak Bola",
-            "sportIcon": "⚽",
-            "eventStartTimeEpoch": 1797676200,
-            "eventEndTimeEpoch": 1797683400,
-            "eventInfo": {
-                "matchId": "4435998",
-                "category": "Football",
-                "sportCategory": "Sepak Bola",
-                "sportIcon": "⚽",
-                "league": "DTV - Turkish Super League",
-                "channelTag": "",
-                "homeTeam": "Konyaspor",
-                "awayTeam": "Eyupspor",
-                "isVersusMatch": true,
-                "matchTitle": "Konyaspor vs Eyupspor",
-                "time": "17:30 WIB - 19/12/2026",
-                "schedule": "Selesai",
-                "isLive": false,
-                "isFinished": true,
-                "status": "Selesai",
-                "t_stamp": 1797676200,
-                "s_stamp": 1797683400,
-                "timestamp": 1797676200000
-            }
         }
     ],
     "meta": {
@@ -8125,7 +8075,7 @@
         "savedAt": "2026-12-19T19:54:50+0700",
         "savedAtMs": 1797684890128,
         "httpStatus": 200,
-        "total": 212,
+        "total": 211,
         "categories": [
             "⭐ Favorites",
             "EVENT",
