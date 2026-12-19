@@ -5960,8 +5960,8 @@
                     "resolutionLabel": "Jadwal (14:00 WIB - 19/12/2026)"
                 }
             ],
-            "eventSchedule": "14:00 WIB - 19/12/2026",
-            "isLiveEvent": false,
+            "eventSchedule": "LIVE NOW",
+            "isLiveEvent": true,
             "league": "DTV - Volleyball League Women",
             "sportCategory": "Bola Voli",
             "sportIcon": "🏐",
@@ -5979,10 +5979,10 @@
                 "isVersusMatch": true,
                 "matchTitle": "Expressway Co Women vs Incheon Heungkuk Pink Spiders Women",
                 "time": "14:00 WIB - 19/12/2026",
-                "schedule": "14:00 WIB - 19/12/2026",
-                "isLive": false,
+                "schedule": "LIVE NOW",
+                "isLive": true,
                 "isFinished": false,
-                "status": "14:00 WIB - 19/12/2026",
+                "status": "LIVE",
                 "t_stamp": 1797663600,
                 "s_stamp": 1797674400,
                 "timestamp": 1797663600000
