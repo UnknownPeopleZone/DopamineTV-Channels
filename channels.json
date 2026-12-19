@@ -4341,7 +4341,7 @@
             "sportCategory": "Sepak Bola",
             "sportIcon": "⚽",
             "eventStartTimeEpoch": 1797699600,
-            "eventEndTimeEpoch": 1797710400,
+            "eventEndTimeEpoch": 1797706800,
             "eventInfo": {
                 "matchId": "4441556",
                 "category": "Football",
@@ -4359,7 +4359,7 @@
                 "isFinished": false,
                 "status": "LIVE",
                 "t_stamp": 1797699600,
-                "s_stamp": 1797710400,
+                "s_stamp": 1797706800,
                 "timestamp": 1797699600000
             },
             "urls": [
@@ -6393,14 +6393,170 @@
             "urls": [
                 "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4"
             ]
+        },
+        {
+            "id": "event_dtv_4433916",
+            "name": "DTV - Spanish La Liga: Getafe vs Levante",
+            "logoUrl": "https://server.dopaminetv.my.id/logo/LALIGA.png",
+            "groupTitle": "EVENT",
+            "order": 41,
+            "tvgId": "event_dtv_4433916",
+            "isFavorite": false,
+            "manifestType": "hls",
+            "url": "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4",
+            "headers": {},
+            "drmConfig": null,
+            "sources": [
+                {
+                    "url": "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4",
+                    "manifestType": "hls",
+                    "resolutionLabel": "HD",
+                    "headers": {},
+                    "drmConfig": null
+                }
+            ],
+            "eventSchedule": "00:30 WIB - 21/12/2026",
+            "isLiveEvent": false,
+            "league": "DTV - Spanish La Liga",
+            "sportCategory": "Sepak Bola",
+            "sportIcon": "⚽",
+            "eventStartTimeEpoch": 1797787800,
+            "eventEndTimeEpoch": 1797798600,
+            "eventInfo": {
+                "matchId": "4433916",
+                "category": "Football",
+                "sportCategory": "Sepak Bola",
+                "sportIcon": "⚽",
+                "league": "DTV - Spanish La Liga",
+                "channelTag": "",
+                "homeTeam": "Getafe",
+                "awayTeam": "Levante",
+                "isVersusMatch": true,
+                "matchTitle": "Getafe vs Levante",
+                "time": "00:30 WIB - 21/12/2026",
+                "schedule": "00:30 WIB - 21/12/2026",
+                "isLive": false,
+                "isFinished": false,
+                "status": "00:30 WIB - 21/12/2026",
+                "t_stamp": 1797787800,
+                "s_stamp": 1797798600,
+                "timestamp": 1797787800000
+            },
+            "urls": [
+                "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4"
+            ]
+        },
+        {
+            "id": "event_dtv_4433918",
+            "name": "DTV - Spanish La Liga: Deportivo Alavés vs Elche",
+            "logoUrl": "https://server.dopaminetv.my.id/logo/LALIGA.png",
+            "groupTitle": "EVENT",
+            "order": 42,
+            "tvgId": "event_dtv_4433918",
+            "isFavorite": false,
+            "manifestType": "hls",
+            "url": "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4",
+            "headers": {},
+            "drmConfig": null,
+            "sources": [
+                {
+                    "url": "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4",
+                    "manifestType": "hls",
+                    "resolutionLabel": "HD",
+                    "headers": {},
+                    "drmConfig": null
+                }
+            ],
+            "eventSchedule": "00:30 WIB - 21/12/2026",
+            "isLiveEvent": false,
+            "league": "DTV - Spanish La Liga",
+            "sportCategory": "Sepak Bola",
+            "sportIcon": "⚽",
+            "eventStartTimeEpoch": 1797787800,
+            "eventEndTimeEpoch": 1797798600,
+            "eventInfo": {
+                "matchId": "4433918",
+                "category": "Football",
+                "sportCategory": "Sepak Bola",
+                "sportIcon": "⚽",
+                "league": "DTV - Spanish La Liga",
+                "channelTag": "",
+                "homeTeam": "Deportivo Alavés",
+                "awayTeam": "Elche",
+                "isVersusMatch": true,
+                "matchTitle": "Deportivo Alavés vs Elche",
+                "time": "00:30 WIB - 21/12/2026",
+                "schedule": "00:30 WIB - 21/12/2026",
+                "isLive": false,
+                "isFinished": false,
+                "status": "00:30 WIB - 21/12/2026",
+                "t_stamp": 1797787800,
+                "s_stamp": 1797798600,
+                "timestamp": 1797787800000
+            },
+            "urls": [
+                "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4"
+            ]
+        },
+        {
+            "id": "event_dtv_4433825",
+            "name": "DTV - Portuguese Primeria Liga: Estrela da Amadora vs Maritimo",
+            "logoUrl": "https://logos1.tcrbg61levl.cfd/aelogo/football/competition/944fcefc160f78322ddcc68ec995040e.png!w80",
+            "groupTitle": "EVENT",
+            "order": 43,
+            "tvgId": "event_dtv_4433825",
+            "isFavorite": false,
+            "manifestType": "hls",
+            "url": "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4",
+            "headers": {},
+            "drmConfig": null,
+            "sources": [
+                {
+                    "url": "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4",
+                    "manifestType": "hls",
+                    "resolutionLabel": "HD",
+                    "headers": {},
+                    "drmConfig": null
+                }
+            ],
+            "eventSchedule": "01:00 WIB - 21/12/2026",
+            "isLiveEvent": false,
+            "league": "DTV - Portuguese Primeria Liga",
+            "sportCategory": "Sepak Bola",
+            "sportIcon": "⚽",
+            "eventStartTimeEpoch": 1797789600,
+            "eventEndTimeEpoch": 1797800400,
+            "eventInfo": {
+                "matchId": "4433825",
+                "category": "Football",
+                "sportCategory": "Sepak Bola",
+                "sportIcon": "⚽",
+                "league": "DTV - Portuguese Primeria Liga",
+                "channelTag": "",
+                "homeTeam": "Estrela da Amadora",
+                "awayTeam": "Maritimo",
+                "isVersusMatch": true,
+                "matchTitle": "Estrela da Amadora vs Maritimo",
+                "time": "01:00 WIB - 21/12/2026",
+                "schedule": "01:00 WIB - 21/12/2026",
+                "isLive": false,
+                "isFinished": false,
+                "status": "01:00 WIB - 21/12/2026",
+                "t_stamp": 1797789600,
+                "s_stamp": 1797800400,
+                "timestamp": 1797789600000
+            },
+            "urls": [
+                "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4"
+            ]
         }
     ],
     "meta": {
         "apiVersion": "V2",
-        "savedAt": "2026-12-20T01:01:03+0700",
-        "savedAtMs": 1797703263222,
+        "savedAt": "2026-12-20T02:00:53+0700",
+        "savedAtMs": 1797706853788,
         "httpStatus": 200,
-        "total": 211,
+        "total": 214,
         "categories": [
             "⭐ Favorites",
             "EVENT",
