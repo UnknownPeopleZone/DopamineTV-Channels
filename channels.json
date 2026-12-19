@@ -4647,8 +4647,8 @@
                     "drmConfig": null
                 }
             ],
-            "eventSchedule": "00:30 WIB - 20/12/2026",
-            "isLiveEvent": false,
+            "eventSchedule": "LIVE NOW",
+            "isLiveEvent": true,
             "league": "DTV - English Premier League",
             "sportCategory": "Sepak Bola",
             "sportIcon": "⚽",
@@ -4666,10 +4666,10 @@
                 "isVersusMatch": true,
                 "matchTitle": "Liverpool vs Tottenham Hotspur",
                 "time": "00:30 WIB - 20/12/2026",
-                "schedule": "00:30 WIB - 20/12/2026",
-                "isLive": false,
+                "schedule": "LIVE NOW",
+                "isLive": true,
                 "isFinished": false,
-                "status": "00:30 WIB - 20/12/2026",
+                "status": "LIVE",
                 "t_stamp": 1797701400,
                 "s_stamp": 1797712200,
                 "timestamp": 1797701400000
@@ -4699,8 +4699,8 @@
                     "drmConfig": null
                 }
             ],
-            "eventSchedule": "00:30 WIB - 20/12/2026",
-            "isLiveEvent": false,
+            "eventSchedule": "LIVE NOW",
+            "isLiveEvent": true,
             "league": "DTV - Bundesliga",
             "sportCategory": "Sepak Bola",
             "sportIcon": "⚽",
@@ -4718,10 +4718,10 @@
                 "isVersusMatch": true,
                 "matchTitle": "RB Leipzig vs Borussia Dortmund",
                 "time": "00:30 WIB - 20/12/2026",
-                "schedule": "00:30 WIB - 20/12/2026",
-                "isLive": false,
+                "schedule": "LIVE NOW",
+                "isLive": true,
                 "isFinished": false,
-                "status": "00:30 WIB - 20/12/2026",
+                "status": "LIVE",
                 "t_stamp": 1797701400,
                 "s_stamp": 1797712200,
                 "timestamp": 1797701400000
@@ -4751,8 +4751,8 @@
                     "drmConfig": null
                 }
             ],
-            "eventSchedule": "00:30 WIB - 20/12/2026",
-            "isLiveEvent": false,
+            "eventSchedule": "LIVE NOW",
+            "isLiveEvent": true,
             "league": "DTV - Spanish La Liga",
             "sportCategory": "Sepak Bola",
             "sportIcon": "⚽",
@@ -4770,10 +4770,10 @@
                 "isVersusMatch": true,
                 "matchTitle": "Osasuna vs Villarreal",
                 "time": "00:30 WIB - 20/12/2026",
-                "schedule": "00:30 WIB - 20/12/2026",
-                "isLive": false,
+                "schedule": "LIVE NOW",
+                "isLive": true,
                 "isFinished": false,
-                "status": "00:30 WIB - 20/12/2026",
+                "status": "LIVE",
                 "t_stamp": 1797701400,
                 "s_stamp": 1797712200,
                 "timestamp": 1797701400000
