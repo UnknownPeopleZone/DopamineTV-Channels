@@ -4647,8 +4647,8 @@
                     "drmConfig": null
                 }
             ],
-            "eventSchedule": "21:30 WIB - 19/12/2026",
-            "isLiveEvent": false,
+            "eventSchedule": "LIVE NOW",
+            "isLiveEvent": true,
             "league": "DTV - Bundesliga",
             "sportCategory": "Sepak Bola",
             "sportIcon": "⚽",
@@ -4666,10 +4666,10 @@
                 "isVersusMatch": true,
                 "matchTitle": "FC Augsburg vs SC Paderborn 07",
                 "time": "21:30 WIB - 19/12/2026",
-                "schedule": "21:30 WIB - 19/12/2026",
-                "isLive": false,
+                "schedule": "LIVE NOW",
+                "isLive": true,
                 "isFinished": false,
-                "status": "21:30 WIB - 19/12/2026",
+                "status": "LIVE",
                 "t_stamp": 1797690600,
                 "s_stamp": 1797701400,
                 "timestamp": 1797690600000
@@ -4699,8 +4699,8 @@
                     "drmConfig": null
                 }
             ],
-            "eventSchedule": "21:30 WIB - 19/12/2026",
-            "isLiveEvent": false,
+            "eventSchedule": "LIVE NOW",
+            "isLiveEvent": true,
             "league": "DTV - Bundesliga",
             "sportCategory": "Sepak Bola",
             "sportIcon": "⚽",
@@ -4718,10 +4718,10 @@
                 "isVersusMatch": true,
                 "matchTitle": "Bayer Leverkusen vs Eintracht Frankfurt",
                 "time": "21:30 WIB - 19/12/2026",
-                "schedule": "21:30 WIB - 19/12/2026",
-                "isLive": false,
+                "schedule": "LIVE NOW",
+                "isLive": true,
                 "isFinished": false,
-                "status": "21:30 WIB - 19/12/2026",
+                "status": "LIVE",
                 "t_stamp": 1797690600,
                 "s_stamp": 1797701400,
                 "timestamp": 1797690600000
@@ -4751,8 +4751,8 @@
                     "drmConfig": null
                 }
             ],
-            "eventSchedule": "21:30 WIB - 19/12/2026",
-            "isLiveEvent": false,
+            "eventSchedule": "LIVE NOW",
+            "isLiveEvent": true,
             "league": "DTV - Bundesliga",
             "sportCategory": "Sepak Bola",
             "sportIcon": "⚽",
@@ -4770,10 +4770,10 @@
                 "isVersusMatch": true,
                 "matchTitle": "SV Elversberg vs Hamburger SV",
                 "time": "21:30 WIB - 19/12/2026",
-                "schedule": "21:30 WIB - 19/12/2026",
-                "isLive": false,
+                "schedule": "LIVE NOW",
+                "isLive": true,
                 "isFinished": false,
-                "status": "21:30 WIB - 19/12/2026",
+                "status": "LIVE",
                 "t_stamp": 1797690600,
                 "s_stamp": 1797701400,
                 "timestamp": 1797690600000
@@ -4803,8 +4803,8 @@
                     "drmConfig": null
                 }
             ],
-            "eventSchedule": "21:30 WIB - 19/12/2026",
-            "isLiveEvent": false,
+            "eventSchedule": "LIVE NOW",
+            "isLiveEvent": true,
             "league": "DTV - Bundesliga",
             "sportCategory": "Sepak Bola",
             "sportIcon": "⚽",
@@ -4822,10 +4822,10 @@
                 "isVersusMatch": true,
                 "matchTitle": "FSV Mainz 05 vs FC Koln",
                 "time": "21:30 WIB - 19/12/2026",
-                "schedule": "21:30 WIB - 19/12/2026",
-                "isLive": false,
+                "schedule": "LIVE NOW",
+                "isLive": true,
                 "isFinished": false,
-                "status": "21:30 WIB - 19/12/2026",
+                "status": "LIVE",
                 "t_stamp": 1797690600,
                 "s_stamp": 1797701400,
                 "timestamp": 1797690600000
