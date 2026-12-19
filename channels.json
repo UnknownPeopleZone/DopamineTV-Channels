@@ -4595,8 +4595,8 @@
                     "drmConfig": null
                 }
             ],
-            "eventSchedule": "02:45 WIB - 20/12/2026",
-            "isLiveEvent": false,
+            "eventSchedule": "LIVE NOW",
+            "isLiveEvent": true,
             "league": "DTV - Italian Serie A",
             "sportCategory": "Sepak Bola",
             "sportIcon": "⚽",
@@ -4614,10 +4614,10 @@
                 "isVersusMatch": true,
                 "matchTitle": "AS Roma vs Juventus",
                 "time": "02:45 WIB - 20/12/2026",
-                "schedule": "02:45 WIB - 20/12/2026",
-                "isLive": false,
+                "schedule": "LIVE NOW",
+                "isLive": true,
                 "isFinished": false,
-                "status": "02:45 WIB - 20/12/2026",
+                "status": "LIVE",
                 "t_stamp": 1797709500,
                 "s_stamp": 1797720300,
                 "timestamp": 1797709500000
