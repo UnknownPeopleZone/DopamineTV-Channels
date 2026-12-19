@@ -7744,56 +7744,6 @@
                 "s_stamp": 1797766200,
                 "timestamp": 1797755400000
             }
-        },
-        {
-            "id": "event_dtv_4501671",
-            "name": "DTV - Indonesian Championship: De Red FC vs Persela Lamongan",
-            "logoUrl": "https://server.dopaminetv.my.id/logo/IDN-CHAMPIONSHIP.png",
-            "groupTitle": "EVENT",
-            "order": 37,
-            "tvgId": "event_dtv_4501671",
-            "isFavorite": false,
-            "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4501671.m3u8?pt=eb507f448f6a4631abca52f4&exp=1797692457",
-            "headers": {},
-            "drmConfig": null,
-            "sources": [
-                {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4501671.m3u8?pt=eb507f448f6a4631abca52f4&exp=1797692457",
-                    "manifestType": "hls",
-                    "headers": {},
-                    "drmConfig": null,
-                    "offlineImageUrl": "https://raw.githubusercontent.com/Chandra2702/DopamineTV/main/offline.png",
-                    "resolutionLabel": "Jadwal (15:30 WIB - 19/12/2026)"
-                }
-            ],
-            "eventSchedule": "Selesai",
-            "isLiveEvent": false,
-            "league": "DTV - Indonesian Championship",
-            "sportCategory": "Sepak Bola",
-            "sportIcon": "⚽",
-            "eventStartTimeEpoch": 1797669000,
-            "eventEndTimeEpoch": 1797676200,
-            "eventInfo": {
-                "matchId": "4501671",
-                "category": "Football",
-                "sportCategory": "Sepak Bola",
-                "sportIcon": "⚽",
-                "league": "DTV - Indonesian Championship",
-                "channelTag": "",
-                "homeTeam": "De Red FC",
-                "awayTeam": "Persela Lamongan",
-                "isVersusMatch": true,
-                "matchTitle": "De Red FC vs Persela Lamongan",
-                "time": "15:30 WIB - 19/12/2026",
-                "schedule": "Selesai",
-                "isLive": false,
-                "isFinished": true,
-                "status": "Selesai",
-                "t_stamp": 1797669000,
-                "s_stamp": 1797676200,
-                "timestamp": 1797669000000
-            }
         }
     ],
     "meta": {
@@ -7801,7 +7751,7 @@
         "savedAt": "2026-12-19T18:00:59+0700",
         "savedAtMs": 1797678059095,
         "httpStatus": 200,
-        "total": 208,
+        "total": 207,
         "categories": [
             "⭐ Favorites",
             "EVENT",
