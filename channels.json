@@ -4491,8 +4491,8 @@
                     "drmConfig": null
                 }
             ],
-            "eventSchedule": "03:00 WIB - 20/12/2026",
-            "isLiveEvent": false,
+            "eventSchedule": "LIVE NOW",
+            "isLiveEvent": true,
             "league": "DTV - Netherlands Eredivisie",
             "sportCategory": "Sepak Bola",
             "sportIcon": "⚽",
@@ -4510,10 +4510,10 @@
                 "isVersusMatch": true,
                 "matchTitle": "FC Utrecht vs SC Heerenveen",
                 "time": "03:00 WIB - 20/12/2026",
-                "schedule": "03:00 WIB - 20/12/2026",
-                "isLive": false,
+                "schedule": "LIVE NOW",
+                "isLive": true,
                 "isFinished": false,
-                "status": "03:00 WIB - 20/12/2026",
+                "status": "LIVE",
                 "t_stamp": 1797710400,
                 "s_stamp": 1797721200,
                 "timestamp": 1797710400000
@@ -6393,214 +6393,6 @@
             "urls": [
                 "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4"
             ]
-        },
-        {
-            "id": "event_dtv_4420509",
-            "name": "DTV - English Premier League: Liverpool vs Tottenham Hotspur",
-            "logoUrl": "https://server.dopaminetv.my.id/logo/EPL.png",
-            "groupTitle": "EVENT",
-            "order": 41,
-            "tvgId": "event_dtv_4420509",
-            "isFavorite": false,
-            "manifestType": "hls",
-            "url": "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4",
-            "headers": {},
-            "drmConfig": null,
-            "sources": [
-                {
-                    "url": "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4",
-                    "manifestType": "hls",
-                    "resolutionLabel": "HD",
-                    "headers": {},
-                    "drmConfig": null
-                }
-            ],
-            "eventSchedule": "Selesai",
-            "isLiveEvent": false,
-            "league": "DTV - English Premier League",
-            "sportCategory": "Sepak Bola",
-            "sportIcon": "⚽",
-            "eventStartTimeEpoch": 1797701400,
-            "eventEndTimeEpoch": 1797708600,
-            "eventInfo": {
-                "matchId": "4420509",
-                "category": "Football",
-                "sportCategory": "Sepak Bola",
-                "sportIcon": "⚽",
-                "league": "DTV - English Premier League",
-                "channelTag": "",
-                "homeTeam": "Liverpool",
-                "awayTeam": "Tottenham Hotspur",
-                "isVersusMatch": true,
-                "matchTitle": "Liverpool vs Tottenham Hotspur",
-                "time": "00:30 WIB - 20/12/2026",
-                "schedule": "Selesai",
-                "isLive": false,
-                "isFinished": true,
-                "status": "Selesai",
-                "t_stamp": 1797701400,
-                "s_stamp": 1797708600,
-                "timestamp": 1797701400000
-            },
-            "urls": [
-                "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4"
-            ]
-        },
-        {
-            "id": "event_dtv_4423301",
-            "name": "DTV - Bundesliga: RB Leipzig vs Borussia Dortmund",
-            "logoUrl": "https://server.dopaminetv.my.id/logo/BUNDESLIGA.png",
-            "groupTitle": "EVENT",
-            "order": 42,
-            "tvgId": "event_dtv_4423301",
-            "isFavorite": false,
-            "manifestType": "hls",
-            "url": "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4",
-            "headers": {},
-            "drmConfig": null,
-            "sources": [
-                {
-                    "url": "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4",
-                    "manifestType": "hls",
-                    "resolutionLabel": "HD",
-                    "headers": {},
-                    "drmConfig": null
-                }
-            ],
-            "eventSchedule": "Selesai",
-            "isLiveEvent": false,
-            "league": "DTV - Bundesliga",
-            "sportCategory": "Sepak Bola",
-            "sportIcon": "⚽",
-            "eventStartTimeEpoch": 1797701400,
-            "eventEndTimeEpoch": 1797708600,
-            "eventInfo": {
-                "matchId": "4423301",
-                "category": "Football",
-                "sportCategory": "Sepak Bola",
-                "sportIcon": "⚽",
-                "league": "DTV - Bundesliga",
-                "channelTag": "",
-                "homeTeam": "RB Leipzig",
-                "awayTeam": "Borussia Dortmund",
-                "isVersusMatch": true,
-                "matchTitle": "RB Leipzig vs Borussia Dortmund",
-                "time": "00:30 WIB - 20/12/2026",
-                "schedule": "Selesai",
-                "isLive": false,
-                "isFinished": true,
-                "status": "Selesai",
-                "t_stamp": 1797701400,
-                "s_stamp": 1797708600,
-                "timestamp": 1797701400000
-            },
-            "urls": [
-                "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4"
-            ]
-        },
-        {
-            "id": "event_dtv_4433919",
-            "name": "DTV - Spanish La Liga: Osasuna vs Villarreal",
-            "logoUrl": "https://server.dopaminetv.my.id/logo/LALIGA.png",
-            "groupTitle": "EVENT",
-            "order": 43,
-            "tvgId": "event_dtv_4433919",
-            "isFavorite": false,
-            "manifestType": "hls",
-            "url": "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4",
-            "headers": {},
-            "drmConfig": null,
-            "sources": [
-                {
-                    "url": "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4",
-                    "manifestType": "hls",
-                    "resolutionLabel": "HD",
-                    "headers": {},
-                    "drmConfig": null
-                }
-            ],
-            "eventSchedule": "Selesai",
-            "isLiveEvent": false,
-            "league": "DTV - Spanish La Liga",
-            "sportCategory": "Sepak Bola",
-            "sportIcon": "⚽",
-            "eventStartTimeEpoch": 1797701400,
-            "eventEndTimeEpoch": 1797708600,
-            "eventInfo": {
-                "matchId": "4433919",
-                "category": "Football",
-                "sportCategory": "Sepak Bola",
-                "sportIcon": "⚽",
-                "league": "DTV - Spanish La Liga",
-                "channelTag": "",
-                "homeTeam": "Osasuna",
-                "awayTeam": "Villarreal",
-                "isVersusMatch": true,
-                "matchTitle": "Osasuna vs Villarreal",
-                "time": "00:30 WIB - 20/12/2026",
-                "schedule": "Selesai",
-                "isLive": false,
-                "isFinished": true,
-                "status": "Selesai",
-                "t_stamp": 1797701400,
-                "s_stamp": 1797708600,
-                "timestamp": 1797701400000
-            },
-            "urls": [
-                "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4"
-            ]
-        },
-        {
-            "id": "event_dtv_4416639",
-            "name": "DTV - Netherlands Eredivisie: Fortuna Sittard vs Sparta Rotterdam",
-            "logoUrl": "https://server.dopaminetv.my.id/logo/EREDIVISI.png",
-            "groupTitle": "EVENT",
-            "order": 44,
-            "tvgId": "event_dtv_4416639",
-            "isFavorite": false,
-            "manifestType": "hls",
-            "url": "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4",
-            "headers": {},
-            "drmConfig": null,
-            "sources": [
-                {
-                    "url": "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4",
-                    "manifestType": "hls",
-                    "resolutionLabel": "HD",
-                    "headers": {},
-                    "drmConfig": null
-                }
-            ],
-            "eventSchedule": "Selesai",
-            "isLiveEvent": false,
-            "league": "DTV - Netherlands Eredivisie",
-            "sportCategory": "Sepak Bola",
-            "sportIcon": "⚽",
-            "eventStartTimeEpoch": 1797702300,
-            "eventEndTimeEpoch": 1797709500,
-            "eventInfo": {
-                "matchId": "4416639",
-                "category": "Football",
-                "sportCategory": "Sepak Bola",
-                "sportIcon": "⚽",
-                "league": "DTV - Netherlands Eredivisie",
-                "channelTag": "",
-                "homeTeam": "Fortuna Sittard",
-                "awayTeam": "Sparta Rotterdam",
-                "isVersusMatch": true,
-                "matchTitle": "Fortuna Sittard vs Sparta Rotterdam",
-                "time": "00:45 WIB - 20/12/2026",
-                "schedule": "Selesai",
-                "isLive": false,
-                "isFinished": true,
-                "status": "Selesai",
-                "t_stamp": 1797702300,
-                "s_stamp": 1797709500,
-                "timestamp": 1797702300000
-            },
-            "urls": [
-                "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4"
-            ]
         }
     ],
     "meta": {
@@ -6608,7 +6400,7 @@
         "savedAt": "2026-12-20T03:00:48+0700",
         "savedAtMs": 1797710448865,
         "httpStatus": 200,
-        "total": 215,
+        "total": 211,
         "categories": [
             "⭐ Favorites",
             "EVENT",
