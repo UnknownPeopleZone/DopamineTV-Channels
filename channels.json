@@ -4491,8 +4491,8 @@
                     "drmConfig": null
                 }
             ],
-            "eventSchedule": "19:30 WIB - 19/12/2026",
-            "isLiveEvent": false,
+            "eventSchedule": "LIVE NOW",
+            "isLiveEvent": true,
             "league": "DTV - English Premier League",
             "sportCategory": "Sepak Bola",
             "sportIcon": "⚽",
@@ -4510,10 +4510,10 @@
                 "isVersusMatch": true,
                 "matchTitle": "Brentford vs Newcastle United",
                 "time": "19:30 WIB - 19/12/2026",
-                "schedule": "19:30 WIB - 19/12/2026",
-                "isLive": false,
+                "schedule": "LIVE NOW",
+                "isLive": true,
                 "isFinished": false,
-                "status": "19:30 WIB - 19/12/2026",
+                "status": "LIVE",
                 "t_stamp": 1797683400,
                 "s_stamp": 1797694200,
                 "timestamp": 1797683400000
