@@ -4393,7 +4393,7 @@
             "sportCategory": "Sepak Bola",
             "sportIcon": "⚽",
             "eventStartTimeEpoch": 1797681600,
-            "eventEndTimeEpoch": 1797692400,
+            "eventEndTimeEpoch": 1797688800,
             "eventInfo": {
                 "matchId": "4501668",
                 "category": "Football",
@@ -4411,7 +4411,7 @@
                 "isFinished": false,
                 "status": "LIVE",
                 "t_stamp": 1797681600,
-                "s_stamp": 1797692400,
+                "s_stamp": 1797688800,
                 "timestamp": 1797681600000
             },
             "urls": [
@@ -6393,14 +6393,118 @@
             "urls": [
                 "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4"
             ]
+        },
+        {
+            "id": "event_dtv_4433917",
+            "name": "DTV - Spanish La Liga: Rayo Vallecano vs Malaga",
+            "logoUrl": "https://server.dopaminetv.my.id/logo/LALIGA.png",
+            "groupTitle": "EVENT",
+            "order": 41,
+            "tvgId": "event_dtv_4433917",
+            "isFavorite": false,
+            "manifestType": "hls",
+            "url": "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4",
+            "headers": {},
+            "drmConfig": null,
+            "sources": [
+                {
+                    "url": "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4",
+                    "manifestType": "hls",
+                    "resolutionLabel": "HD",
+                    "headers": {},
+                    "drmConfig": null
+                }
+            ],
+            "eventSchedule": "20:00 WIB - 20/12/2026",
+            "isLiveEvent": false,
+            "league": "DTV - Spanish La Liga",
+            "sportCategory": "Sepak Bola",
+            "sportIcon": "⚽",
+            "eventStartTimeEpoch": 1797771600,
+            "eventEndTimeEpoch": 1797782400,
+            "eventInfo": {
+                "matchId": "4433917",
+                "category": "Football",
+                "sportCategory": "Sepak Bola",
+                "sportIcon": "⚽",
+                "league": "DTV - Spanish La Liga",
+                "channelTag": "",
+                "homeTeam": "Rayo Vallecano",
+                "awayTeam": "Malaga",
+                "isVersusMatch": true,
+                "matchTitle": "Rayo Vallecano vs Malaga",
+                "time": "20:00 WIB - 20/12/2026",
+                "schedule": "20:00 WIB - 20/12/2026",
+                "isLive": false,
+                "isFinished": false,
+                "status": "20:00 WIB - 20/12/2026",
+                "t_stamp": 1797771600,
+                "s_stamp": 1797782400,
+                "timestamp": 1797771600000
+            },
+            "urls": [
+                "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4"
+            ]
+        },
+        {
+            "id": "event_dtv_4435999",
+            "name": "DTV - Turkish Super League: Samsunspor vs Gazisehir Gaziantep",
+            "logoUrl": "https://server.dopaminetv.my.id/logo/SuperLig.png",
+            "groupTitle": "EVENT",
+            "order": 42,
+            "tvgId": "event_dtv_4435999",
+            "isFavorite": false,
+            "manifestType": "hls",
+            "url": "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4",
+            "headers": {},
+            "drmConfig": null,
+            "sources": [
+                {
+                    "url": "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4",
+                    "manifestType": "hls",
+                    "resolutionLabel": "HD",
+                    "headers": {},
+                    "drmConfig": null
+                }
+            ],
+            "eventSchedule": "20:00 WIB - 20/12/2026",
+            "isLiveEvent": false,
+            "league": "DTV - Turkish Super League",
+            "sportCategory": "Sepak Bola",
+            "sportIcon": "⚽",
+            "eventStartTimeEpoch": 1797771600,
+            "eventEndTimeEpoch": 1797782400,
+            "eventInfo": {
+                "matchId": "4435999",
+                "category": "Football",
+                "sportCategory": "Sepak Bola",
+                "sportIcon": "⚽",
+                "league": "DTV - Turkish Super League",
+                "channelTag": "",
+                "homeTeam": "Samsunspor",
+                "awayTeam": "Gazisehir Gaziantep",
+                "isVersusMatch": true,
+                "matchTitle": "Samsunspor vs Gazisehir Gaziantep",
+                "time": "20:00 WIB - 20/12/2026",
+                "schedule": "20:00 WIB - 20/12/2026",
+                "isLive": false,
+                "isFinished": false,
+                "status": "20:00 WIB - 20/12/2026",
+                "t_stamp": 1797771600,
+                "s_stamp": 1797782400,
+                "timestamp": 1797771600000
+            },
+            "urls": [
+                "https://raw.githubusercontent.com/xdra77/dummy/refs/heads/main/update.mp4"
+            ]
         }
     ],
     "meta": {
         "apiVersion": "V2",
-        "savedAt": "2026-12-19T20:00:52+0700",
-        "savedAtMs": 1797685252445,
+        "savedAt": "2026-12-19T21:01:08+0700",
+        "savedAtMs": 1797688868834,
         "httpStatus": 200,
-        "total": 211,
+        "total": 213,
         "categories": [
             "⭐ Favorites",
             "EVENT",
@@ -6426,7 +6530,7 @@
         },
         "lastAutoUpdate": {
             "source": "POST /api/v2/catalog/sync",
-            "channels": 212
+            "channels": 213
         }
     }
 }
