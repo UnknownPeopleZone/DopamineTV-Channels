@@ -5947,17 +5947,46 @@
             "tvgId": "event_dtv_2305799",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2305799.m3u8?pt=de9e64ca2c39c8f7172de5db&exp=1797678045",
-            "headers": {},
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream/2305799.m3u8?sid=1033522&site=2001&st=13&pt=a93ef17228081710f7e7f571&exp=1797681644",
+            "headers": {
+                "Referer": "https://morgan01cf.8l3duspoken587uclock.cfd/",
+                "Origin": "https://morgan01cf.8l3duspoken587uclock.cfd",
+                "User-Agent": "rbapp/tv-snd-3.2.3"
+            },
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2305799.m3u8?pt=de9e64ca2c39c8f7172de5db&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream/2305799.m3u8?sid=1033522&site=2001&st=13&pt=a93ef17228081710f7e7f571&exp=1797681644",
                     "manifestType": "hls",
-                    "headers": {},
+                    "headers": {
+                        "Referer": "https://morgan01cf.8l3duspoken587uclock.cfd/",
+                        "Origin": "https://morgan01cf.8l3duspoken587uclock.cfd",
+                        "User-Agent": "rbapp/tv-snd-3.2.3"
+                    },
                     "drmConfig": null,
-                    "offlineImageUrl": "https://raw.githubusercontent.com/Chandra2702/DopamineTV/main/offline.png",
-                    "resolutionLabel": "Jadwal (14:00 WIB - 19/12/2026)"
+                    "resolutionLabel": "Server 1 (TUV TH)"
+                },
+                {
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream/2305799.m3u8?sid=1034850&site=2001&st=13&pt=a93ef17228081710f7e7f571&exp=1797681644",
+                    "manifestType": "hls",
+                    "headers": {
+                        "Referer": "https://morgan01cf.8l3duspoken587uclock.cfd/",
+                        "Origin": "https://morgan01cf.8l3duspoken587uclock.cfd",
+                        "User-Agent": "rbapp/tv-snd-3.2.3"
+                    },
+                    "drmConfig": null,
+                    "resolutionLabel": "Server 2 (NVR)"
+                },
+                {
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream/2305799.m3u8?sid=1040446&site=2001&st=13&pt=a93ef17228081710f7e7f571&exp=1797681644",
+                    "manifestType": "hls",
+                    "headers": {
+                        "Referer": "https://morgan01cf.8l3duspoken587uclock.cfd/",
+                        "Origin": "https://morgan01cf.8l3duspoken587uclock.cfd",
+                        "User-Agent": "rbapp/tv-snd-3.2.3"
+                    },
+                    "drmConfig": null,
+                    "resolutionLabel": "Server 3 (VUS)"
                 }
             ],
             "eventSchedule": "LIVE NOW",
@@ -5997,12 +6026,12 @@
             "tvgId": "event_dtv_4501671",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4501671.m3u8?pt=cc1a7fd211c9c61b1b8ee075&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4501671.m3u8?pt=cee8e53a27934e2a86e54e8c&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4501671.m3u8?pt=cc1a7fd211c9c61b1b8ee075&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4501671.m3u8?pt=cee8e53a27934e2a86e54e8c&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -6047,12 +6076,12 @@
             "tvgId": "event_dtv_4435998",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4435998.m3u8?pt=45ef1d631884be285ce8b51d&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4435998.m3u8?pt=ead27fafa9b39d10aba66779&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4435998.m3u8?pt=45ef1d631884be285ce8b51d&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4435998.m3u8?pt=ead27fafa9b39d10aba66779&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -6097,12 +6126,12 @@
             "tvgId": "event_dtv_4501039",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4501039.m3u8?pt=cb9611802d4f423ef933d34c&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4501039.m3u8?pt=d5ff54d96982fd75199f96a1&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4501039.m3u8?pt=cb9611802d4f423ef933d34c&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4501039.m3u8?pt=d5ff54d96982fd75199f96a1&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -6147,12 +6176,12 @@
             "tvgId": "event_dtv_4501668",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4501668.m3u8?pt=ac44993f9dd3f1296d607b4f&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4501668.m3u8?pt=d4a6fa69b1179dee1ba6e8f7&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4501668.m3u8?pt=ac44993f9dd3f1296d607b4f&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4501668.m3u8?pt=d4a6fa69b1179dee1ba6e8f7&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -6197,12 +6226,12 @@
             "tvgId": "event_dtv_4420511",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4420511.m3u8?pt=ca43432767c7a097e6e52a0b&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4420511.m3u8?pt=20f6f34e982abf72408cda6f&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4420511.m3u8?pt=ca43432767c7a097e6e52a0b&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4420511.m3u8?pt=20f6f34e982abf72408cda6f&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -6247,12 +6276,12 @@
             "tvgId": "event_dtv_4433922",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433922.m3u8?pt=bbd5aa5faf9032f86e240939&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433922.m3u8?pt=529b5ea26735181e610690fd&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433922.m3u8?pt=bbd5aa5faf9032f86e240939&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433922.m3u8?pt=529b5ea26735181e610690fd&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -6297,12 +6326,12 @@
             "tvgId": "event_dtv_4436006",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4436006.m3u8?pt=0797d3acc7248da791bdb092&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4436006.m3u8?pt=2aea80826b9b5eb88d7dc010&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4436006.m3u8?pt=0797d3acc7248da791bdb092&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4436006.m3u8?pt=2aea80826b9b5eb88d7dc010&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -6347,12 +6376,12 @@
             "tvgId": "event_dtv_4501087",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4501087.m3u8?pt=9c47c994909ea845f7b26140&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4501087.m3u8?pt=3fe3cb2f2f5c2e34306a8478&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4501087.m3u8?pt=9c47c994909ea845f7b26140&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4501087.m3u8?pt=3fe3cb2f2f5c2e34306a8478&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -6397,12 +6426,12 @@
             "tvgId": "event_dtv_4441552",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4441552.m3u8?pt=2e9eb0a531e7212db3b4c659&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4441552.m3u8?pt=54c4318d567cfd5f1e8d7b7b&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4441552.m3u8?pt=2e9eb0a531e7212db3b4c659&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4441552.m3u8?pt=54c4318d567cfd5f1e8d7b7b&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -6447,12 +6476,12 @@
             "tvgId": "event_dtv_4423297",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4423297.m3u8?pt=fff90d7d81ca6f318cf04355&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4423297.m3u8?pt=379acb95be5834a83b4c4dc4&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4423297.m3u8?pt=fff90d7d81ca6f318cf04355&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4423297.m3u8?pt=379acb95be5834a83b4c4dc4&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -6497,12 +6526,12 @@
             "tvgId": "event_dtv_4423298",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4423298.m3u8?pt=4cbc38e9af9a9616477a502d&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4423298.m3u8?pt=6a25a5456b45082c63bf4b33&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4423298.m3u8?pt=4cbc38e9af9a9616477a502d&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4423298.m3u8?pt=6a25a5456b45082c63bf4b33&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -6547,12 +6576,12 @@
             "tvgId": "event_dtv_4423300",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4423300.m3u8?pt=3e051aa841b17045a5277ee5&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4423300.m3u8?pt=b2559efa71a3addfc3651141&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4423300.m3u8?pt=3e051aa841b17045a5277ee5&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4423300.m3u8?pt=b2559efa71a3addfc3651141&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -6597,12 +6626,12 @@
             "tvgId": "event_dtv_4423305",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4423305.m3u8?pt=da65a882d115b4db88dc846e&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4423305.m3u8?pt=1e373d94674e79f6f0674b6d&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4423305.m3u8?pt=da65a882d115b4db88dc846e&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4423305.m3u8?pt=1e373d94674e79f6f0674b6d&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -6647,12 +6676,12 @@
             "tvgId": "event_dtv_4420506",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4420506.m3u8?pt=eaf68ce6e22a84f70f683e55&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4420506.m3u8?pt=cb236a5444b403bce6879825&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4420506.m3u8?pt=eaf68ce6e22a84f70f683e55&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4420506.m3u8?pt=cb236a5444b403bce6879825&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -6697,12 +6726,12 @@
             "tvgId": "event_dtv_4420508",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4420508.m3u8?pt=10c9d22838995465a2ecedc1&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4420508.m3u8?pt=6714e16d46540a1f656888ea&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4420508.m3u8?pt=10c9d22838995465a2ecedc1&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4420508.m3u8?pt=6714e16d46540a1f656888ea&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -6747,12 +6776,12 @@
             "tvgId": "event_dtv_4420513",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4420513.m3u8?pt=79e23a1aa617645f75d88b77&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4420513.m3u8?pt=cbce2ea3057e4d781e394a65&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4420513.m3u8?pt=79e23a1aa617645f75d88b77&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4420513.m3u8?pt=cbce2ea3057e4d781e394a65&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -6797,12 +6826,12 @@
             "tvgId": "event_dtv_4433915",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433915.m3u8?pt=b65d0c1b8e76fb153a0784de&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433915.m3u8?pt=3d8bfd7045c75f20dc258fbc&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433915.m3u8?pt=b65d0c1b8e76fb153a0784de&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433915.m3u8?pt=3d8bfd7045c75f20dc258fbc&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -6847,12 +6876,12 @@
             "tvgId": "event_dtv_4416637",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4416637.m3u8?pt=9eb73aa14ce4143563a6fa3b&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4416637.m3u8?pt=9812a171db9d516c12ac5d05&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4416637.m3u8?pt=9eb73aa14ce4143563a6fa3b&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4416637.m3u8?pt=9812a171db9d516c12ac5d05&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -6897,12 +6926,12 @@
             "tvgId": "event_dtv_4436005",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4436005.m3u8?pt=4703efa626e28e9b82e2d620&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4436005.m3u8?pt=38df0a87258ea7971b5f5f8c&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4436005.m3u8?pt=4703efa626e28e9b82e2d620&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4436005.m3u8?pt=38df0a87258ea7971b5f5f8c&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -6947,12 +6976,12 @@
             "tvgId": "event_dtv_4441556",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4441556.m3u8?pt=92ed104047fbe045fb0c7583&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4441556.m3u8?pt=08df5054c7154ebc07992c71&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4441556.m3u8?pt=92ed104047fbe045fb0c7583&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4441556.m3u8?pt=08df5054c7154ebc07992c71&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -6997,12 +7026,12 @@
             "tvgId": "event_dtv_4420509",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4420509.m3u8?pt=6e209b91da3b34ed37d14a2d&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4420509.m3u8?pt=2ece92d638a0f48b8e20de79&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4420509.m3u8?pt=6e209b91da3b34ed37d14a2d&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4420509.m3u8?pt=2ece92d638a0f48b8e20de79&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -7047,12 +7076,12 @@
             "tvgId": "event_dtv_4423301",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4423301.m3u8?pt=26724969376c27af3e9e876b&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4423301.m3u8?pt=0c6dd7e3a778ccc07449f7ba&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4423301.m3u8?pt=26724969376c27af3e9e876b&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4423301.m3u8?pt=0c6dd7e3a778ccc07449f7ba&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -7097,12 +7126,12 @@
             "tvgId": "event_dtv_4433919",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433919.m3u8?pt=c9971e3b4283b3f7f7232118&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433919.m3u8?pt=e8e57b16c878073acd8e0795&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433919.m3u8?pt=c9971e3b4283b3f7f7232118&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433919.m3u8?pt=e8e57b16c878073acd8e0795&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -7147,12 +7176,12 @@
             "tvgId": "event_dtv_4416639",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4416639.m3u8?pt=96f6426f3db3084e7c2efad2&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4416639.m3u8?pt=e0051496ec5ea45c3c6270e6&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4416639.m3u8?pt=96f6426f3db3084e7c2efad2&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4416639.m3u8?pt=e0051496ec5ea45c3c6270e6&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -7197,12 +7226,12 @@
             "tvgId": "event_dtv_4433828",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433828.m3u8?pt=e339644d7e419c149fb83e56&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433828.m3u8?pt=8341a2f40bcd222afd43f93d&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433828.m3u8?pt=e339644d7e419c149fb83e56&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433828.m3u8?pt=8341a2f40bcd222afd43f93d&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -7247,12 +7276,12 @@
             "tvgId": "event_dtv_4441554",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4441554.m3u8?pt=13fe3ac5b6b32483519ccfd7&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4441554.m3u8?pt=d48c40e44d284879d8350dcf&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4441554.m3u8?pt=13fe3ac5b6b32483519ccfd7&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4441554.m3u8?pt=d48c40e44d284879d8350dcf&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -7297,12 +7326,12 @@
             "tvgId": "event_dtv_4416631",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4416631.m3u8?pt=3477962052eb892244fa20fe&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4416631.m3u8?pt=56a94c5fe31abc4a41c14942&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4416631.m3u8?pt=3477962052eb892244fa20fe&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4416631.m3u8?pt=56a94c5fe31abc4a41c14942&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -7347,12 +7376,12 @@
             "tvgId": "event_dtv_4433923",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433923.m3u8?pt=c00e4f9b7d88be189a073975&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433923.m3u8?pt=7f335cb521d1080b8435b1c8&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433923.m3u8?pt=c00e4f9b7d88be189a073975&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433923.m3u8?pt=7f335cb521d1080b8435b1c8&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -7397,12 +7426,12 @@
             "tvgId": "event_dtv_4433829",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433829.m3u8?pt=77f5a6b4af72f118e71ce985&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433829.m3u8?pt=6f12ab078fe80685e725bdb6&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433829.m3u8?pt=77f5a6b4af72f118e71ce985&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_4433829.m3u8?pt=6f12ab078fe80685e725bdb6&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -7447,12 +7476,12 @@
             "tvgId": "event_dtv_2306598",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2306598.m3u8?pt=7b3df0c47de8be5392ac1143&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2306598.m3u8?pt=1cfae9726fa1d0ad898d135d&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2306598.m3u8?pt=7b3df0c47de8be5392ac1143&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2306598.m3u8?pt=1cfae9726fa1d0ad898d135d&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -7497,12 +7526,12 @@
             "tvgId": "event_dtv_2306605",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2306605.m3u8?pt=e5a688244f68b12db792f0e3&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2306605.m3u8?pt=126ad146afb1d8b55fc45113&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2306605.m3u8?pt=e5a688244f68b12db792f0e3&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2306605.m3u8?pt=126ad146afb1d8b55fc45113&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -7547,12 +7576,12 @@
             "tvgId": "event_dtv_2306613",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2306613.m3u8?pt=2315a243f317e688a36db332&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2306613.m3u8?pt=ef004bf56070da104ede852e&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2306613.m3u8?pt=2315a243f317e688a36db332&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2306613.m3u8?pt=ef004bf56070da104ede852e&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -7597,12 +7626,12 @@
             "tvgId": "event_dtv_2306620",
             "isFavorite": false,
             "manifestType": "hls",
-            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2306620.m3u8?pt=e708bef261d1c24dd157b036&exp=1797678045",
+            "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2306620.m3u8?pt=8fd0ef96c3afe8ab7a764f89&exp=1797681644",
             "headers": {},
             "drmConfig": null,
             "sources": [
                 {
-                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2306620.m3u8?pt=e708bef261d1c24dd157b036&exp=1797678045",
+                    "url": "https://server.dopaminetv.my.id/api/v1/events/stream-offline/event_dtv_2306620.m3u8?pt=8fd0ef96c3afe8ab7a764f89&exp=1797681644",
                     "manifestType": "hls",
                     "headers": {},
                     "drmConfig": null,
@@ -7641,8 +7670,8 @@
     ],
     "meta": {
         "apiVersion": "V2",
-        "savedAt": "2026-12-19T14:00:47+0700",
-        "savedAtMs": 1797663647071,
+        "savedAt": "2026-12-19T15:00:45+0700",
+        "savedAtMs": 1797667245720,
         "httpStatus": 200,
         "total": 205,
         "categories": [
