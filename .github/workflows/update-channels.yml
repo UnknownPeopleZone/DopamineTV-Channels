@@ -1,0 +1,160 @@
+name: Update DopamineTV channels
+
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: dopaminetv-channels
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TZ: Asia/Jakarta
+    outputs:
+      channels: ${{ steps.fetch.outputs.channels }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore proxy pool
+        uses: actions/cache/restore@v4
+        with:
+          path: proxies.txt
+          key: dtv-proxies-${{ github.run_id }}
+          restore-keys: dtv-proxies-
+
+      - name: Install dependencies
+        run: python3 -m pip install cryptography
+
+      - name: Fetch channel list from V2 API
+        id: fetch
+        env:
+          DTV_PLAYLIST: channels.json
+          DTV_DEVICE_ID: ${{ secrets.DTV_DEVICE_ID }}
+          DTV_DEVICE_MODEL: ${{ secrets.DTV_DEVICE_MODEL }}
+          DTV_APP_VERSION: ${{ secrets.DTV_APP_VERSION }}
+          DTV_APP_UPDATE_JSON: ${{ secrets.DTV_APP_UPDATE_JSON }}
+          DTV_FAILURE_REPORT_PATH: ${{ runner.temp }}/update-failure.json
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_ADMIN_ID: ${{ secrets.TELEGRAM_ADMIN_ID }}
+        run: |
+          python3 scripts/update_channels.py
+          echo "channels=$(python3 -c 'import json;print(len(json.load(open("channels.json"))["channels"]))')" >> "$GITHUB_OUTPUT"
+
+      - name: Save failure report
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: update-failure-report
+          path: ${{ runner.temp }}/update-failure.json
+          if-no-files-found: ignore
+          retention-days: 1
+
+      - name: Commit changes
+        run: |
+          if git diff --quiet -- channels.json; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add channels.json
+          git commit -m "chore: auto-update channels.json"
+          for attempt in 1 2 3 4 5; do
+            if git push; then
+              exit 0
+            fi
+            echo "push rejected on attempt $attempt; rebasing onto latest main"
+            git pull --rebase -X theirs origin main
+          done
+          echo "::error::could not push channels.json after 5 attempts"
+          exit 1
+
+      - name: Clear older runs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          gh run list --workflow update-channels.yml --limit 400 --json databaseId \
+            --jq '.[1:] | .[].databaseId' |
+            while IFS= read -r run_id; do
+              [ -n "$run_id" ] || continue
+              gh api --method DELETE "repos/$GITHUB_REPOSITORY/actions/runs/$run_id"
+              echo "Deleted old workflow run $run_id"
+            done
+
+  deploy:
+    needs: update
+    uses: ./.github/workflows/deploy-pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: dopaminetv-pages
+      cancel-in-progress: false
+
+  notify:
+    needs: [update, deploy]
+    if: failure() && needs.update.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Report deploy failure to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_ADMIN_ID: ${{ secrets.TELEGRAM_ADMIN_ID }}
+          DEPLOY_RESULT: ${{ needs.deploy.result }}
+        run: |
+          set -euo pipefail
+          if [ -z "${TELEGRAM_BOT_TOKEN:-}" ] || [ -z "${TELEGRAM_ADMIN_ID:-}" ]; then
+            echo "::warning::TELEGRAM_BOT_TOKEN or TELEGRAM_ADMIN_ID is unset; skipping Telegram report"
+            exit 0
+          fi
+
+          run_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          message="$RUNNER_TEMP/telegram.txt"
+          python3 - "$run_url" "$DEPLOY_RESULT" > "$message" <<'PY'
+          import sys
+
+          run_url, deploy_result = sys.argv[1:]
+          print("❌ DopamineTV: channels deployed to Pages failed")
+          print(f"status: deploy={deploy_result}")
+          print(f"run: {run_url}")
+          PY
+
+          response="$RUNNER_TEMP/telegram-response.json"
+          curl --silent --show-error \
+            --retry 3 --retry-all-errors --retry-delay 2 --max-time 25 \
+            --output "$response" \
+            --request POST \
+            --data-urlencode "chat_id=$TELEGRAM_ADMIN_ID" \
+            --data-urlencode "text@$message" \
+            "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage"
+          python3 - "$response" <<'PY'
+          import json
+          import sys
+
+          with open(sys.argv[1], encoding="utf-8") as handle:
+              response = json.load(handle)
+          if response.get("ok") is not True:
+              description = response.get("description", "unknown Telegram API error")
+              raise SystemExit(f"Telegram rejected failure report: {description}")
+          PY
+          echo "Telegram failure report sent"
