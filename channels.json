@@ -6017,8 +6017,8 @@
                     "resolutionLabel": "Jadwal (19:00 WIB - 19/12/2026)"
                 }
             ],
-            "eventSchedule": "19:00 WIB - 19/12/2026",
-            "isLiveEvent": false,
+            "eventSchedule": "LIVE NOW",
+            "isLiveEvent": true,
             "league": "DTV - Indonesian Championship",
             "sportCategory": "Sepak Bola",
             "sportIcon": "⚽",
@@ -6036,10 +6036,10 @@
                 "isVersusMatch": true,
                 "matchTitle": "Persiku Kudus vs Persikad Depok",
                 "time": "19:00 WIB - 19/12/2026",
-                "schedule": "19:00 WIB - 19/12/2026",
-                "isLive": false,
+                "schedule": "LIVE NOW",
+                "isLive": true,
                 "isFinished": false,
-                "status": "19:00 WIB - 19/12/2026",
+                "status": "LIVE",
                 "t_stamp": 1797681600,
                 "s_stamp": 1797692400,
                 "timestamp": 1797681600000
@@ -6067,8 +6067,8 @@
                     "resolutionLabel": "Jadwal (19:00 WIB - 19/12/2026)"
                 }
             ],
-            "eventSchedule": "19:00 WIB - 19/12/2026",
-            "isLiveEvent": false,
+            "eventSchedule": "LIVE NOW",
+            "isLiveEvent": true,
             "league": "DTV - Indonesian Championship",
             "sportCategory": "Sepak Bola",
             "sportIcon": "⚽",
@@ -6086,10 +6086,10 @@
                 "isVersusMatch": true,
                 "matchTitle": "Deltras Sidoarjo vs Kendal Tornado FC",
                 "time": "19:00 WIB - 19/12/2026",
-                "schedule": "19:00 WIB - 19/12/2026",
-                "isLive": false,
+                "schedule": "LIVE NOW",
+                "isLive": true,
                 "isFinished": false,
-                "status": "19:00 WIB - 19/12/2026",
+                "status": "LIVE",
                 "t_stamp": 1797681600,
                 "s_stamp": 1797692400,
                 "timestamp": 1797681600000
