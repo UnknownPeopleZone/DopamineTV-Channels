@@ -4803,8 +4803,8 @@
                     "drmConfig": null
                 }
             ],
-            "eventSchedule": "00:45 WIB - 20/12/2026",
-            "isLiveEvent": false,
+            "eventSchedule": "LIVE NOW",
+            "isLiveEvent": true,
             "league": "DTV - Netherlands Eredivisie",
             "sportCategory": "Sepak Bola",
             "sportIcon": "⚽",
@@ -4822,10 +4822,10 @@
                 "isVersusMatch": true,
                 "matchTitle": "Fortuna Sittard vs Sparta Rotterdam",
                 "time": "00:45 WIB - 20/12/2026",
-                "schedule": "00:45 WIB - 20/12/2026",
-                "isLive": false,
+                "schedule": "LIVE NOW",
+                "isLive": true,
                 "isFinished": false,
-                "status": "00:45 WIB - 20/12/2026",
+                "status": "LIVE",
                 "t_stamp": 1797702300,
                 "s_stamp": 1797713100,
                 "timestamp": 1797702300000
