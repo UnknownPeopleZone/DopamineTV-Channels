@@ -6957,8 +6957,8 @@
                     "resolutionLabel": "Jadwal (22:15 WIB - 19/12/2026)"
                 }
             ],
-            "eventSchedule": "22:15 WIB - 19/12/2026",
-            "isLiveEvent": false,
+            "eventSchedule": "LIVE NOW",
+            "isLiveEvent": true,
             "league": "DTV - Spanish La Liga",
             "sportCategory": "Sepak Bola",
             "sportIcon": "⚽",
@@ -6976,10 +6976,10 @@
                 "isVersusMatch": true,
                 "matchTitle": "Valencia vs RCD Espanyol",
                 "time": "22:15 WIB - 19/12/2026",
-                "schedule": "22:15 WIB - 19/12/2026",
-                "isLive": false,
+                "schedule": "LIVE NOW",
+                "isLive": true,
                 "isFinished": false,
-                "status": "22:15 WIB - 19/12/2026",
+                "status": "LIVE",
                 "t_stamp": 1797693300,
                 "s_stamp": 1797704100,
                 "timestamp": 1797693300000
