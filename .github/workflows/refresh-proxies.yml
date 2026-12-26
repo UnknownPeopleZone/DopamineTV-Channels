@@ -1,0 +1,64 @@
+name: Refresh proxy pool
+
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: refresh-proxies
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Restore previous proxy pool
+        uses: actions/cache/restore@v6
+        with:
+          path: proxies.txt
+          key: dtv-proxies-${{ github.run_id }}
+          restore-keys: dtv-proxies-
+
+      - name: Harvest proxies and merge into proxies.txt
+        env:
+          DTV_V2_SECRET: ${{ secrets.V2_SECRET }}
+          DTV_APP_VERSION: ${{ secrets.DTV_APP_VERSION }}
+        run: python3 scripts/refresh_proxies.py
+
+      - name: Save proxy pool for the update workflow
+        if: ${{ hashFiles('proxies.txt') != '' }}
+        uses: actions/cache/save@v6
+        with:
+          path: proxies.txt
+          key: dtv-proxies-${{ github.run_id }}
+
+      - name: Clear older runs
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          runs="$RUNNER_TEMP/successful-runs.txt"
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs?per_page=100" \
+            --jq '.workflow_runs[] | select(.status == "completed" and .conclusion == "success") | .id' \
+            > "$runs"
+          while IFS= read -r run_id; do
+            [ -n "$run_id" ] || continue
+            if [ "$run_id" = "$GITHUB_RUN_ID" ]; then
+              continue
+            fi
+            gh api --method DELETE "repos/$GITHUB_REPOSITORY/actions/runs/$run_id" >/dev/null
+            echo "Deleted old workflow run $run_id"
+          done < "$runs"

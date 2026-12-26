@@ -1,0 +1,155 @@
+name: Update DopamineTV live events
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Update DopamineTV channels"]
+    types: [completed]
+
+permissions:
+  actions: write
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: dopaminetv-events
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      TZ: Asia/Jakarta
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    outputs:
+      pushed: ${{ steps.push.outputs.pushed }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: python3 -m pip install cryptography
+
+      - name: Wait for channel update, then refresh checkout
+        run: |
+          set -euo pipefail
+          deadline=$((SECONDS + 1800))
+          while :; do
+            active=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow update-channels.yml \
+              --status queued --status in_progress --status waiting \
+              --status pending --status requested \
+              --limit 5 --json databaseId --jq 'length')
+            [ "$active" -eq 0 ] && break
+            if [ "$SECONDS" -ge "$deadline" ]; then
+              echo "::warning::update-channels still active after 30 min; continuing"
+              break
+            fi
+            echo "update-channels active; waiting"
+            sleep 15
+          done
+          git fetch origin main
+          git reset --hard origin/main
+
+      - name: Apply expiry and live state
+        id: apply
+        env:
+          DTV_V2_SECRET: ${{ secrets.V2_SECRET }}
+          DTV_APP_UPDATE_JSON: ${{ secrets.DTV_APP_UPDATE_JSON }}
+          DTV_DESKTOP_UPDATE_JSON: ${{ secrets.DTV_DESKTOP_UPDATE_JSON }}
+        run: |
+          set -euo pipefail
+          python3 scripts/update_events.py --playlist channels
+          if git diff --quiet -- channels; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Push with channel update priority
+        id: push
+        if: steps.apply.outputs.changed == 'true'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          wait_for_channels() {
+            local deadline=$((SECONDS + 300))
+            while :; do
+              local active
+              active=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow update-channels.yml \
+                --status queued --status in_progress --status waiting \
+                --status pending --status requested \
+                --limit 5 --json databaseId --jq 'length')
+              [ "$active" -eq 0 ] && return 0
+              [ "$SECONDS" -ge "$deadline" ] && return 0
+              sleep 15
+            done
+          }
+
+          echo "pushed=false" >> "$GITHUB_OUTPUT"
+          cp channels "$RUNNER_TEMP/channels"
+
+          for attempt in 1 2 3; do
+            wait_for_channels
+            git fetch --quiet origin main
+            git reset --hard --quiet origin/main
+            cp "$RUNNER_TEMP/channels" channels
+            if git diff --quiet -- channels; then
+              echo "::notice::event changes superseded by update-channels; nothing to push"
+              exit 0
+            fi
+            git add channels
+            git commit --quiet -m "chore(events): update live event state"
+            if git push --quiet origin HEAD:main; then
+              echo "pushed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "push rejected on attempt $attempt; retrying"
+            sleep 10
+          done
+
+          echo "::error::could not push event changes after 3 attempts"
+          exit 1
+
+      - name: Clear older runs
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          runs="$RUNNER_TEMP/successful-runs.txt"
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs?per_page=100" \
+            --jq '.workflow_runs[] | select(.status == "completed" and .conclusion == "success") | .id' \
+            > "$runs"
+          while IFS= read -r run_id; do
+            [ -n "$run_id" ] || continue
+            if [ "$run_id" = "$GITHUB_RUN_ID" ]; then
+              continue
+            fi
+            gh api --method DELETE "repos/$GITHUB_REPOSITORY/actions/runs/$run_id" >/dev/null
+            echo "Deleted old workflow run $run_id"
+          done < "$runs"
+
+  deploy:
+    needs: update
+    if: needs.update.outputs.pushed == 'true'
+    uses: ./.github/workflows/deploy-pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: dopaminetv-pages
+      cancel-in-progress: false

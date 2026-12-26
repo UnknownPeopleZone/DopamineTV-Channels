@@ -1,0 +1,106 @@
+name: Maintenance
+
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: write
+
+concurrency:
+  group: dopaminetv-maintenance
+  cancel-in-progress: false
+
+jobs:
+  clear:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TZ: Asia/Jakarta
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: python3 -m pip install cryptography
+
+      - name: Empty channels array
+        env:
+          DTV_V2_SECRET: ${{ secrets.V2_SECRET }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import sys
+          import time
+
+          sys.path.insert(0, "scripts")
+          import secure_store
+
+          path = "channels"
+          data = secure_store.read_playlist(path)
+          meta = data.get("meta")
+          already_empty = not data.get("channels") and (
+              not isinstance(meta, dict) or meta.get("total") in (None, 0)
+          )
+          if not already_empty:
+              data["channels"] = []
+              if isinstance(meta, dict):
+                  meta["total"] = 0
+                  meta["savedAt"] = time.strftime("%Y-%m-%dT%H:%M:%S%z", time.localtime())
+                  meta["savedAtMs"] = int(time.time() * 1000)
+              secure_store.write_playlist(path, data)
+          PY
+          cp channels "$RUNNER_TEMP/channels"
+
+      - name: Commit and push
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch --quiet origin main
+          git reset --hard --quiet origin/main
+          cp "$RUNNER_TEMP/channels" channels
+          if git diff --quiet -- channels; then
+            echo "channels already empty"
+            exit 0
+          fi
+          git add channels
+          git commit --quiet -m "chore(maintenance): empty channels list"
+          git push --force-with-lease origin HEAD:main
+
+      - name: Clear older runs
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          runs="$RUNNER_TEMP/successful-runs.txt"
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs?per_page=100" \
+            --jq '.workflow_runs[] | select(.status == "completed" and .conclusion == "success") | .id' \
+            > "$runs"
+          while IFS= read -r run_id; do
+            [ -n "$run_id" ] || continue
+            if [ "$run_id" = "$GITHUB_RUN_ID" ]; then
+              continue
+            fi
+            gh api --method DELETE "repos/$GITHUB_REPOSITORY/actions/runs/$run_id" >/dev/null
+            echo "Deleted old workflow run $run_id"
+          done < "$runs"
+
+  deploy:
+    needs: clear
+    uses: ./.github/workflows/deploy-pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: dopaminetv-pages
+      cancel-in-progress: false
